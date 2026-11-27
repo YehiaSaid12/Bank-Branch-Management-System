@@ -1,6 +1,6 @@
 package bankbranchds;
 public class TellerQueue {
-    //OLD ARRAY DECLARATION -->TellerRequest[] items = new TellerRequest[3];
+    //OLD ARRAY DECLARATION -->TellerRequest[] items = new TellerRequest[3];.
     // changed because the pdf requires constants specifically.
     static final int CAPACITY = 3;
 TellerRequest[] items = new TellerRequest[CAPACITY];
