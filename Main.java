@@ -3,7 +3,7 @@ package bankbranchds;
 import java.util.Scanner;
 
 public class Main {
-// .
+// ..
     static AccountList accounts = new AccountList();
     static TellerQueue line = new TellerQueue();
     static UndoStack undo = new UndoStack();
