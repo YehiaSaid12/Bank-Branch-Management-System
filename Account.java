@@ -1,6 +1,6 @@
 package bankbranchds;
 public class Account {
-    // changed balance from int to long so i can prevent integer overflow
+    // changed balance from int to long so i can prevent integer overflow.
     int number;
     String name;
     long balance;
